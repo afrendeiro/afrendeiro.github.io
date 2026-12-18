@@ -55,6 +55,9 @@ body {
     .navbar.fixed-top .navbar-nav.me-auto {
         margin-top: .5rem;
         border-top: 1px solid var(--bs-border-color);
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        column-gap: 1rem;
     }
     .navbar.fixed-top .navbar-nav.me-auto .nav-link {
         padding: .6rem .25rem;
