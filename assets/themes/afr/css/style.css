@@ -26,7 +26,56 @@ html, body {
 }
 
 body {
+    padding-top: 64px;    /* clear the fixed-top navbar (replaces the old <br><br> spacer) */
     padding-bottom: 60px; /* leave room for the fixed-bottom footer */
+}
+
+/* homepage portrait (head-and-shoulders crop, see scripts/make_portrait.py) */
+.portrait {
+    width: 100%;
+    max-width: 220px;
+    height: auto;
+    border-radius: .5rem;
+    margin-bottom: .5rem;
+}
+@media (max-width: 575.98px) {
+    .portrait {
+        max-width: 160px;
+        border-radius: 50%;
+    }
+}
+
+/* collapsed navbar (below the lg breakpoint) */
+@media (max-width: 991.98px) {
+    .navbar.fixed-top .navbar-collapse {
+        max-height: calc(100vh - 60px);
+        overflow-y: auto;
+    }
+    /* page links: full-width tap targets separated by thin rules */
+    .navbar.fixed-top .navbar-nav.me-auto {
+        margin-top: .5rem;
+        border-top: 1px solid var(--bs-border-color);
+    }
+    .navbar.fixed-top .navbar-nav.me-auto .nav-link {
+        padding: .6rem .25rem;
+        border-bottom: 1px solid var(--bs-border-color);
+    }
+    /* social icons: one evenly spaced row with larger tap targets */
+    .navbar.fixed-top .navbar-nav.flex-row {
+        justify-content: space-around;
+        padding: .5rem 0;
+        font-size: 1.25rem;
+        border-bottom: 1px solid var(--bs-border-color);
+    }
+    .navbar.fixed-top .navbar-nav.flex-row .nav-link {
+        padding: .5rem !important;
+    }
+    .navbar.fixed-top form[role="search"] {
+        margin: .75rem 0;
+    }
+    .navbar.fixed-top .dropdown-toggle {
+        padding: .5rem .25rem;
+    }
 }
 
 body, h1, h2, h3, h4, h5, h6 {

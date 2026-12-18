@@ -9,7 +9,7 @@ description: "My personal website"
 
 <div class="row">
     <div class="col-sm-3 text-center">  <!--  custom-col-width -->
-        <img src="me.jpg" alt="It's me, André!" class="img-fluid mx-auto d-block">
+        <img src="me_portrait.webp" alt="It's me, André!" class="portrait img-fluid mx-auto d-block" width="600" height="600">
         <dl>
             <dt>
                 <span property="foaf:firstName">André</span>
