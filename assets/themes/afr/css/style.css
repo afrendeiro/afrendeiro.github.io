@@ -111,6 +111,28 @@ body, h1, h2, h3, h4, h5, h6 {
 .pub-cols li {
     break-inside: avoid;
 }
+/* keep the floated Altmetric/Dimensions badges inside their entry */
+.pub-cols li > p::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+/* long unbreakable strings (DOIs, URLs, titles) must wrap instead of widening the page */
+.pub-cols, #research ul {
+    overflow-wrap: anywhere;
+}
+
+/* single column on phones and small tablets */
+@media (max-width: 767.98px) {
+    #research ul,
+    .pub-cols {
+        column-count: 1;
+    }
+    .pub-cols {
+        padding-left: 1.5rem;
+    }
+}
 
 .pub-highlight {
     border: 1px solid var(--bs-primary);
