@@ -1,0 +1,22 @@
+<div class="row blog-main" id="talks">
+    <h3>Talks</h3>
+    <small><span class="badge text-bg-primary"><i class="bi bi-star-fill me-1"></i>Invited</span> invited talks and seminars</small><br>
+    <div class="col-sm-12">
+        <ol reversed="" class="pub-cols">
+            {% for talk in site.data.talks %}
+            <li{% if talk.invited %} class="pub-highlight"{% endif %}>
+                <p>
+                    {% if talk.invited %}<span class="badge text-bg-primary"><i class="bi bi-star-fill me-1"></i>Invited</span>{% endif %}
+                    {% case talk.role %}
+                    {% when "panel" %}<span class="badge text-bg-secondary"><i class="bi bi-people me-1"></i>Panel</span>
+                    {% else %}{% if talk.event_type == "workshop" %}<span class="badge text-bg-secondary"><i class="bi bi-tools me-1"></i>Workshop</span>{% endif %}
+                    {% endcase %}
+                    <strong>{% if talk.url != "" %}<a href="{{ talk.url }}">{{ talk.event }}</a>{% else %}{{ talk.event }}{% endif %}</strong>.
+                    <br>&ldquo;{{ talk.title }}&rdquo;.
+                    <br>{{ talk.location }}, <time datetime="{{ talk.date }}">{{ talk.month }}</time>.
+                </p>
+            </li>
+            {% endfor %}
+        </ol>
+    </div>
+</div>

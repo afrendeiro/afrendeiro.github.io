@@ -143,8 +143,8 @@
   authors: Barbara Katharina Geist, Julia Guthrie, Hunor Kertesz, Oana Kulterer, Thomas
     Nakuz, Lukas Nics, Eva-Maria Patronas, <u>André F. Rendeiro</u>, Chrysoula Vraka,
     Josef Yu, Stefan Grünert, Marcus Hacker
-  title: Metabolic organ networks derived from PET scans are a novel biomarker for
-    overall health status and identify white adipose tissue as key organ in homeostasis
+  title: 'The metabolic organ connectome: A novel approach to measure allostatic load
+    during health-to-disease transition'
   journal: Med
   year: 2025
   type: journal
@@ -162,7 +162,7 @@
 - doi: 10.1186/s13059-024-03469-3
   authors: Yimin Zheng, Zhihang Zheng, <u>André F. Rendeiro</u><sup>+</sup>, Edwin
     Cheung<sup>+</sup>
-  title: 'Marsilea: An intuitive generalized visualization paradigm for complex datasets'
+  title: 'Marsilea: an intuitive generalized paradigm for composable visualizations'
   journal: Genome Biology
   year: 2025
   type: journal
@@ -211,7 +211,7 @@
     Amelie Nemc, Djurdja Pasajlic, Anna Kusienicka, Daniele Barreca, Nikolaus Fortelny,
     <u>André F. Rendeiro</u>, Florian Halbritter, Wolfgang Weninger, Thomas Decker,
     Matthias Farlik, Christoph Bock
-  title: Integrated time series analysis and high-content CRISPR screening delineates
+  title: Integrated time-series analysis and high-content CRISPR screening delineate
     the dynamics of macrophage immune regulation
   journal: Cell Systems
   year: 2025
@@ -247,7 +247,7 @@
   authors: Andreas Reicher, Jiří Reiniš, Maria Ciobanu, Pavel Rūžícka, Monika Malik,
     Marton Szellós, Viktoriia Kartysh, Tatjana Tomek, Anna Koren, <u>André F. Rendeiro</u>,
     Stefan Kubicek
-  title: Pooled multicolor tagging for visualizing subcellular protein dynamics
+  title: Pooled multicolour tagging for visualizing subcellular protein dynamics
   journal: Nature Cell Biology
   year: 2024
   type: journal
@@ -287,8 +287,8 @@
     Shohdy, Jyothi Manohar, Shaham Beg, David Wilkes, Brian Robinson, Francesca Khani,
     Rohan Bareja, Scott Tagawa, Andrea Sboner, Olivier Elemento, Bishoy Morris Faltas,
     Juan Miguel Mosquera
-  title: The evolution of genomic, transcriptomic, and single-cell protein markers
-    of metastatic upper tract urothelial carcinoma
+  title: The evolution of metastatic upper tract urothelial carcinoma through genomic-transcriptomic
+    and single-cell protein markers analysis
   journal: Nature Communications
   year: 2024
   type: journal
@@ -333,7 +333,8 @@
     F. Rendeiro</u>, Aharon G Freud, Bethany Mundy-Bosse, Johannes C Melms, Shira
     E Eisman, Benjamin Izar, Eli Grunstein, Thomas J Connors, Olivier Elemento, Amir
     Horowitz, Emily Mace
-  title: Mapping human natural killer cell development in tonsil
+  title: Mapping human natural killer cell development in pediatric tonsil by imaging
+    mass cytometry and high-resolution microscopy
   journal: BioRxiv
   year: 2023
   type: preprint
@@ -517,7 +518,7 @@
   title: Metabolic and immune markers for precise monitoring of COVID-19 severity
     and treatment
   journal: Frontiers in Immunology
-  year: 2021
+  year: 2022
   type: journal
   highlight: false
   resources:
@@ -552,8 +553,8 @@
 - doi: 10.1038/s41592-021-01153-z
   authors: Paul Datlinger<sup>*</sup>, <u>André F. Rendeiro</u><sup>*</sup>, Thorina
     Boenke, Thomas Krausgruber, Daniele Barreca, Christoph Bock
-  title: Ultra-high throughput single-cell RNA sequencing by combinatorial fluidic
-    indexing
+  title: Ultra-high-throughput single-cell RNA sequencing and perturbation screening
+    with combinatorial fluidic indexing
   journal: Nature Methods
   year: 2021
   type: journal
@@ -656,7 +657,7 @@
     Thomas J Cahill, Christoph Bock, Jurga Laurencikiene, Mark J Crabtree, Madeleine
     E Lemieux, Niels P Riksen, Mihai G Netea, Craig E Wheelock, Keith M Channon, Mikael
     Rydén, Irina A Udalova, Ricardo Carnicer, Robin P Choudhury
-  title: Hyperglycaemia Induces Trained Immunity in Macrophages and Their Precursors
+  title: Hyperglycemia Induces Trained Immunity in Macrophages and Their Precursors
     and Promotes Atherosclerosis
   journal: Circulation
   year: 2021

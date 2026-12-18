@@ -68,3 +68,7 @@ description: "My personal website"
 <hr>
 
 {% include publications.html %}
+
+<hr>
+
+{% include talks.html %}

@@ -3,6 +3,8 @@ _theme_packages/*
 .jekyll-cache/
 .jekyll-metadata
 
+AGENTS.md
+
 .bundle/
 
 Thumbs.db
