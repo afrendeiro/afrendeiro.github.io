@@ -254,9 +254,9 @@
   date: '2021-10-01'
   month: October 2021
   year: 2021
-  event_type: conference
+  event_type: invited
   role: speaker
-  invited: false
+  invited: true
   url: https://web.archive.org/web/20210917163909/https://go.fluidigm.com/IMCSummit2021
 - title: Chromatin mapping and single-cell immune profiling define the temporal dynamics
     of Ibrutinib response in CLL
